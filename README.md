@@ -1,3 +1,4 @@
+Proyecto final desarrollado junto a mi compañero LRondinelli04 de la materia Seminario de Lenguajes: JavaScript de la carrera Analista de Sistemas de la UNLP
 <div align="center"> 
   
 # ENUNCIADO DEL PROYECTO FINAL
